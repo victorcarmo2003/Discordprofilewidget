@@ -1,0 +1,200 @@
+{
+  "enabled": true,
+  "title": "HAKOR Roblox Portfolio",
+  "widget_top": {
+    "layout": "widget_top_hero",
+    "components": {
+      "hero_image": {
+        "fields": {
+          "image": {
+            "type": "data",
+            "name": "hero_image",
+            "presentation": "image"
+          }
+        }
+      },
+      "title": {
+        "fields": {
+          "text": {
+            "type": "data",
+            "name": "display_name",
+            "presentation": "text"
+          }
+        }
+      },
+      "subtitle_1": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Role",
+            "presentation": "text"
+          },
+          "text": {
+            "type": "data",
+            "name": "subtitle",
+            "presentation": "text"
+          }
+        }
+      },
+      "subtitle_2": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Specialty",
+            "presentation": "text"
+          },
+          "text": {
+            "type": "data",
+            "name": "specialty",
+            "presentation": "text"
+          }
+        }
+      },
+      "subtitle_3": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Site",
+            "presentation": "text"
+          },
+          "text": {
+            "type": "data",
+            "name": "portfolio",
+            "presentation": "text"
+          }
+        }
+      }
+    }
+  },
+  "widget_bottom": {
+    "layout": "widget_bottom_stats",
+    "components": {
+      "stat_1": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Focus",
+            "presentation": "text"
+          },
+          "value": {
+            "type": "data",
+            "name": "work",
+            "presentation": "text"
+          }
+        }
+      },
+      "stat_2": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Games",
+            "presentation": "text"
+          },
+          "value": {
+            "type": "data",
+            "name": "projects",
+            "presentation": "number"
+          }
+        }
+      },
+      "stat_3": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Since",
+            "presentation": "text"
+          },
+          "value": {
+            "type": "data",
+            "name": "since",
+            "presentation": "text"
+          }
+        }
+      },
+      "stat_4": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Visits",
+            "presentation": "text"
+          },
+          "value": {
+            "type": "data",
+            "name": "views",
+            "presentation": "number"
+          }
+        }
+      },
+      "stat_5": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Favorites",
+            "presentation": "text"
+          },
+          "value": {
+            "type": "data",
+            "name": "favorites",
+            "presentation": "number"
+          }
+        }
+      },
+      "stat_6": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Playing",
+            "presentation": "text"
+          },
+          "value": {
+            "type": "data",
+            "name": "active_players",
+            "presentation": "number"
+          }
+        }
+      }
+    }
+  },
+  "mini_profile": {
+    "layout": "mini_profile_hero_stat",
+    "components": {
+      "hero_image": {
+        "fields": {
+          "image": {
+            "type": "data",
+            "name": "hero_image",
+            "presentation": "image"
+          }
+        }
+      },
+      "stat": {
+        "fields": {
+          "label": {
+            "type": "static",
+            "value": "Visits",
+            "presentation": "text"
+          },
+          "text": {
+            "type": "data",
+            "name": "views",
+            "presentation": "number"
+          }
+        }
+      }
+    }
+  },
+  "add_widget_preview": {
+    "layout": "add_widget_preview_hero",
+    "components": {
+      "hero_image": {
+        "fields": {
+          "image": {
+            "type": "data",
+            "name": "hero_image",
+            "presentation": "image"
+          }
+        }
+      }
+    }
+  }
+}

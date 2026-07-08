@@ -1,0 +1,41 @@
+{
+  "name": "discord-profile-widget",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local MVP for Discord profile application widgets.",
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.json",
+    "oauth:url": "tsx src/scripts/oauthUrl.ts",
+    "register:commands": "tsx src/scripts/registerCommands.ts",
+    "list:widget-configs": "tsx src/scripts/listWidgetConfigs.ts",
+    "create:widget-config": "tsx src/scripts/createWidgetConfig.ts",
+    "publish:widget-config": "tsx src/scripts/publishWidgetConfig.ts",
+    "push:widget": "tsx src/scripts/pushWidget.ts",
+    "sync:roblox": "tsx src/scripts/syncRobloxStats.ts",
+    "get:widget-profile": "tsx src/scripts/getWidgetProfile.ts",
+    "batcher:run": "tsx src/scripts/runWidgetBatcher.ts",
+    "batcher:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-widget-batcher.ps1",
+    "batcher:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/stop-widget-batcher.ps1",
+    "batcher:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/status-widget-batcher.ps1",
+    "tray:start": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/start-widget-tray.ps1",
+    "tray:stop": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/stop-widget-tray.ps1",
+    "tray:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/status-widget-tray.ps1",
+    "startup:install": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-startup-task.ps1",
+    "startup:uninstall": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/uninstall-startup-task.ps1",
+    "startup:status": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/status-startup-task.ps1",
+    "check:config": "tsx src/scripts/checkConfig.ts"
+  },
+  "dependencies": {
+    "discord-interactions": "^4.1.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.10.7",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}

@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+widget-data.local.json
+widget-config.local.json
+data/*.json
+logs/
+*.log
+assets/tray-icon.ico
